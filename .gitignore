@@ -1,0 +1,22 @@
+# builds
+out/
+**/build/
+*.bin
+*.map
+*.elf
+*.oelf
+# logs and captures from test runs on a console
+*.log
+klog*.txt
+console-log*.txt
+usb-probe*.txt
+kbm/config.ini
+# research notes (kept locally)
+NOTES.md
+# the PC preview's working files
+app/pc/out/
+app/pc/fake/
+app/pc/app0/
+app/pc/kbm_preview
+__pycache__/
+vpad-test/real.txt
